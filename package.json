@@ -1,6 +1,9 @@
 {
   "name": "LangLLVM",
   "version": "1.0.0",
+  "engines": {
+    "node": ">=22"
+  },
   "main": "src/index.ts",
   "license": "MIT",
   "description": "My language compiler",
@@ -8,10 +11,15 @@
   "author": "Kai Henningsen",
   "dependencies": {
     "@types/node": "^12.0.2",
-    "llvm-node": "^2.1.0"
+    "llvm-node": "^3.0.0"
   },
   "devDependencies": {
     "pegjs": "^0.10.0",
     "typescript": "^3.4.5"
+  },
+  "resolutions": {
+    "axios": "0.34.0",
+    "semver": "5.7.2",
+    "tar": "8.1.2"
   }
 }
